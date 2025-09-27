@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Трезвый водитель Алматы</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; color: #333; }
+    header, footer { background: #222; color: #fff; text-align: center; padding: 20px; }
+    main { padding: 20px; max-width: 800px; margin: auto; }
+    h1, h2 { color: #007bff; }
+    .btn { display: inline-block; background: #007bff; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    form input, form textarea, form button { width: 100%; padding: 10px; margin: 5px 0; box-sizing: border-box; }
+    form button { background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    ul { padding-left: 20px; }
+    a.tel { color: #007bff; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Трезвый водитель Алматы</h1>
+  <p>Безопасно. Быстро. Надёжно.</p>
+  <a href="#order" class="btn">Вызвать водителя</a>
+</header>
+
+<main>
+  <section>
+    <h2>Как это работает</h2>
+    <ul>
+      <li>Вы звоните или оставляете заявку</li>
+      <li>Водитель приезжает в течение 15–30 минут</li>
+      <li>Вас доставляют домой на вашем авто</li>
+      <li>Оплата наличными или переводом</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Услуги</h2>
+    <ul>
+      <li>Трезвый водитель по Алматы</li>
+      <li>Перегон авто на СТО</li>
+      <li>Сопровождение на мероприятиях</li>
+      <li>Ночной тариф / VIP-услуги</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Цены</h2>
+    <table>
+      <tr><th>Услуга</th><th>Цена от (₸)</th></tr>
+      <tr><td>По городу (до 10 км)</td><td>3 000</td></tr>
+      <tr><td>За пределы Алматы</td><td>от 5 000</td></tr>
+      <tr><td>Ночной тариф (после 22:00)</td><td>+20%</td></tr>
+      <tr><td>VIP-водитель</td><td>10 000</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Почему мы</h2>
+    <ul>
+      <li>Работаем без офиса — всё онлайн</li>
+      <li>Водители с опытом от 3 лет</li>
+      <li>Страхование ответственности</li>
+      <li>Конфиденциальность и вежливость</li>
+    </ul>
+  </section>
+
+  <section id="order">
+    <h2>Заказать водителя</h2>
+    <form>
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="tel" placeholder="Телефон" required>
+      <input type="text" placeholder="Адрес подачи" required>
+      <input type="datetime-local" required>
+      <textarea placeholder="Комментарий (необязательно)"></textarea>
+      <button type="submit">Отправить заявку</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Контакты</h2>
+    <p>📞 Телефон / WhatsApp: <a class="tel" href="tel:+77474388470">+7 747 438 8470</a></p>
+    <p>🕒 Работаем круглосуточно, без выходных</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Трезвый водитель Алматы</p>
+</footer>
+
+</body>
+</html>
